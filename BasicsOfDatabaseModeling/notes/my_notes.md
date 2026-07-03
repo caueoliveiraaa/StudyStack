@@ -12,7 +12,7 @@ Entities are tables in the database where data is stored. They are very similar 
 
 Relationships between entities tells us how two different tables relate to one another. How many customers are connected to just one sale? How many products can be connected to how many shops?
 
-### Cardinality 
+### Cardinality
 
 Cardinality refers to the numerical relationship between rows in one table and rows in another table. It basically tells how many instances of an entity relate to how many instances of another one.
 
